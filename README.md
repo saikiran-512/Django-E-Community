@@ -1,6 +1,6 @@
-# Django Blog Application
+# Django E-Community Application
 
-A blog application developed using Django 5.2 and PostgreSQL, following the *Django 5 By Example – Fifth Edition* book.
+A E-Community application developed using Django 5.2 and PostgreSQL, following the *Django 5 By Example – Fifth Edition* book.
 
 ## Features
 
